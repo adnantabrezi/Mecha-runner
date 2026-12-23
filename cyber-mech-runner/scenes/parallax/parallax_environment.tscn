@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bka6a76xr3crd"]
+
+[ext_resource type="Script" uid="uid://dvbb3ew1gbxl2" path="res://scripts/world/parallax_city_3d.gd" id="1_px"]
+
+[node name="ParallaxCity3D" type="Node3D" unique_id=1078621476]
+script = ExtResource("1_px")

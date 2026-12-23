@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dlh5fqwf1nhcm"]
+
+[ext_resource type="Script" uid="uid://cwdd6v0l8krfy" path="res://tests/parallax_verify.gd" id="1"]
+
+[node name="ParallaxVerify" type="Node" unique_id=983124431]
+script = ExtResource("1")

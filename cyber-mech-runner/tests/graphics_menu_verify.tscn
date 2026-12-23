@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bnh3cib3trbp4"]
+
+[ext_resource type="Script" uid="uid://bo38xx10l1at2" path="res://tests/graphics_menu_verify.gd" id="1"]
+
+[node name="GraphicsMenuVerify" type="Node" unique_id=1644413873]
+process_mode = 3
+script = ExtResource("1")

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b8n27lc74aqr3"]
+
+[ext_resource type="Script" uid="uid://3xiv478y3pvs" path="res://tests/touch_controls_verify.gd" id="1"]
+
+[node name="TouchControlsVerify" type="Node" unique_id=1322579878]
+process_mode = 3
+script = ExtResource("1")

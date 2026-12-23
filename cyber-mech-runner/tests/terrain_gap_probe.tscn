@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://6blei06wc6e1"]
+
+[ext_resource type="Script" uid="uid://co6dkxu1h88e0" path="res://tests/terrain_gap_probe.gd" id="1"]
+
+[node name="TerrainGapProbe" type="Node3D" unique_id=1529452780]
+script = ExtResource("1")

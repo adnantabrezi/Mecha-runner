@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/mobility_hud_verify.gd" id="1"]
+
+[node name="MobilityHudVerify" type="Node"]
+script = ExtResource("1")

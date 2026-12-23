@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Cyber Mech Runner — Free 3D Sci-Fi Endless Runner &amp; 2P Co-Op (Web &amp; Android)</title>
+    <meta name="description" content="Play Cyber Mech Runner free in your browser or on Android. Morph across 6 forms from Cyber Car to Overlord Mech &amp; 2P Giga-Fusion, fight 6 Sector Bosses including Junk Colossus, conquer Boss Rush &amp; Daily Seeds, and unlock 25 skins &amp; 4 Weapon Modules.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Adnan Tabrezi">
+    <meta name="keywords" content="Cyber Mech Runner, Godot WebGL game, endless runner, sci-fi runner, mech game, browser game, 2P co-op game, Android APK, 3D platformer, cyberpunk runner">
+    <link rel="canonical" href="https://mech-runner.adnantabrezi.me/" id="seo-canonical">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cyber Mech Runner">
+    <meta property="og:title" content="Cyber Mech Runner — 6-Stage Mech Evolution, 5 Bosses &amp; 2P Co-Op">
+    <meta property="og:description" content="Evolve from Cyber Car to Overlord Mech &amp; Giga-Fusion Co-Op, conquer 6 Sector Bosses (incl. Junk Colossus), Boss Rush, Daily Seeds &amp; Mutators, unlock 25 skins &amp; 4 Weapon Modules, and play on Web &amp; Android.">
+    <meta property="og:url" content="https://mech-runner.adnantabrezi.me/" id="seo-og-url">
+    <meta property="og:image" content="https://mech-runner.adnantabrezi.me/TemplateData/og-image.png" id="seo-og-image">
+    <meta property="og:image:secure_url" content="https://mech-runner.adnantabrezi.me/TemplateData/og-image.png" id="seo-og-image-secure">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cyber Mech Runner — a neon mech racing through a cyber sci-fi skyline">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cyber Mech Runner — 6-Stage Mech Evolution, Boss Arenas &amp; 2P Co-Op">
+    <meta name="twitter:description" content="Free 3D Web &amp; Android runner: 6 evolution stages, 6 Sector Bosses + Boss Rush, 4 Weapon Modules, 25 skins, Key Remapping, and Local / LAN / WebSocket Co-Op.">
+    <meta name="twitter:image" content="https://mech-runner.adnantabrezi.me/TemplateData/og-image.png" id="seo-twitter-image">
+    <meta name="twitter:image:alt" content="Cyber Mech Runner key art with neon mech and title">
+
+    <meta name="theme-color" content="#040712">
+    <meta name="color-scheme" content="dark">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Cyber Mech Runner">
+    <meta name="application-name" content="Cyber Mech Runner">
+    <link rel="icon" type="image/svg+xml" href="TemplateData/favicon.svg">
+    <link rel="apple-touch-icon" href="TemplateData/icon-192.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://mech-runner.adnantabrezi.me/#website",
+          "url": "https://mech-runner.adnantabrezi.me/",
+          "name": "Cyber Mech Runner",
+          "description": "Free 3D Web & Android sci-fi runner with six-stage car-to-mech evolution, five Sector Bosses, Overdrive Loops, and 2-player co-op.",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://mech-runner.adnantabrezi.me/#organization" }
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://mech-runner.adnantabrezi.me/#game",
+          "name": "Cyber Mech Runner",
+          "url": "https://mech-runner.adnantabrezi.me/",
+          "description": "Cyber Mech Runner is a free 3D Web & Android endless sci-fi action runner. Morph across 6 forms from Cyber Car to Overlord Mech and Giga-Fusion Co-Op, defeat 5 Sector Bosses, and survive endless Overdrive Loops.",
+          "image": "https://mech-runner.adnantabrezi.me/TemplateData/og-image.png",
+          "genre": ["Endless Runner", "Sci-Fi", "Action", "Platformer", "Arcade"],
+          "gamePlatform": ["Web browser", "WebGL", "Android"],
+          "applicationCategory": "Game",
+          "operatingSystem": "Any modern browser with WebGL 2 or Android 8.0+",
+          "playMode": ["SinglePlayer", "CoOp"],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          "publisher": { "@id": "https://mech-runner.adnantabrezi.me/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://mech-runner.adnantabrezi.me/#organization",
+          "name": "Cyber Mech Runner",
+          "url": "https://mech-runner.adnantabrezi.me/",
+          "logo": "https://mech-runner.adnantabrezi.me/TemplateData/icon-512.png"
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="TemplateData/style.css?v=20261213-overdrive-v2">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#play" class="brand">
+          <svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0B132B"/>
+            <rect x="2" y="2" width="60" height="60" rx="12" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="2"/>
+            <path d="M16 22L32 10L48 22L44 46L32 54L20 46L16 22Z" fill="#0F172A" stroke="#00E5FF" stroke-width="2.5"/>
+            <path d="M21 30L32 34L43 30L40 38L32 41L24 38L21 30Z" fill="#00E5FF"/>
+            <path d="M26 44L32 48L38 44" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">CYBER <span>MECH</span> RUNNER</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#play">Play</a>
+          <a href="#evolution">Evolution</a>
+          <a href="#special-modes">Bosses &amp; Gear</a>
+          <a href="#threats">Enemies</a>
+          <a href="#sectors">Sectors</a>
+          <a href="#controls">Controls</a>
+        </nav>
+
+        <div class="nav-actions">
+          <span class="pill-version">GODOT 4 · OVERDRIVE EDITION</span>
+          <a class="btn-apk" href="/CyberMechRunner.apk" download="CyberMechRunner.apk">Download APK</a>
+          <button type="button" class="btn-primary" id="nav-fullscreen-btn">Fullscreen</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="play">
+        <div class="hero-command">
+          <div class="hero-unit hero-unit-left" aria-hidden="true">
+            <img src="TemplateData/renders/omega-overlord-mech.png" alt="">
+          </div>
+          <div class="hero-center">
+            <div class="hero-kicker">
+              <span class="hero-dot"></span>
+              ONLINE · 5 SECTORS + BOSS RUSH · DAILY SEEDS · MUTATORS · 2P CO-OP
+            </div>
+            <h1 class="hero-title">Cyber Mech Runner</h1>
+            <p class="hero-sub">Evolve across 6 chassis forms from Cyber Car to Overlord Mech, combine in 2P Giga-Fusion, conquer 6 Sector Bosses (including Junk Colossus), customize 4 Weapon Modules, and survive Boss Rush &amp; endless Overdrive Loops.</p>
+            <div class="hero-chips">
+              <span class="hud-chip hud-chip-cyan">6 Evolution Stages</span>
+              <span class="hud-chip hud-chip-crimson">6 Bosses + Boss Rush</span>
+              <span class="hud-chip hud-chip-amber">25 Skins · 4 Weapons</span>
+              <span class="hud-chip">Sector Select · Daily Seed · Codex</span>
+            </div>
+          </div>
+          <div class="hero-unit hero-unit-right" aria-hidden="true">
+            <img src="TemplateData/renders/void-harvester-boss.png" alt="">
+          </div>
+        </div>
+
+        <div class="theater-card">
+          <div class="unity-stage">
+            <div id="unity-fullscreen-container">
+              <canvas id="unity-canvas" tabindex="-1"></canvas>
+              <button type="button" class="btn-exit-fs" id="exit-theater-btn">Exit Fullscreen</button>
+              <div id="unity-warning"></div>
+
+              <div id="unity-loading-container">
+                <div class="loader-emblem">
+                  <div class="loader-ring"></div>
+                  <div class="loader-ring-inner"></div>
+                  <img class="loader-mech-img" src="TemplateData/renders/omega-overlord-mech.png" alt="Overlord Mech">
+                </div>
+                <p class="loader-title">CYBER MECH RUNNER</p>
+                <p class="loader-status" id="loader-status">BOOTING NEURAL CORE...</p>
+                <div class="loader-track-wrap">
+                  <div class="loader-track">
+                    <div id="unity-progress-bar-full"></div>
+                  </div>
+                  <div class="loader-meta">
+                    <span id="loader-stage">INITIALIZING WEB ENGINE</span>
+                    <span id="loader-percent">4%</span>
+                  </div>
+                </div>
+                <p class="loader-tip">Tip: Dash [<kbd>E</kbd> / Right-Click] shatters shielded Aegis Vanguards, and active Power-Ups automatically hold their timer during Boss Intro cutscenes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="theater-bar">
+            <div class="keycaps" aria-label="Quick controls">
+              <span class="key-item"><kbd>A</kbd><kbd>D</kbd> Drive</span>
+              <span class="key-item"><kbd>SPACE</kbd> Jump / Multi-Jet</span>
+              <span class="key-item"><kbd>F</kbd> / L-Click Fire</span>
+              <span class="key-item"><kbd>E</kbd> / R-Click Dash</span>
+              <span class="key-item"><kbd>Q</kbd> Switch Weapon</span>
+              <span class="key-item"><kbd>C</kbd> Co-Op Fuse</span>
+              <span class="key-item"><kbd>P</kbd> Pause</span>
+            </div>
+            <div class="theater-actions">
+              <a class="btn-apk" href="/CyberMechRunner.apk" download="CyberMechRunner.apk">Android APK</a>
+              <button type="button" class="btn-ghost" id="copy-link-btn">Copy Link</button>
+              <button type="button" class="btn-ghost" id="unity-fullscreen-button">Fullscreen</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="evolution" class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">HANGAR BAY // 6-STAGE TRANSFORMATIONS</span>
+            <h2 class="section-title">6-Stage Evolution Hangar</h2>
+          </div>
+          <p class="section-desc">Smash Reactor Core Pods mid-run to morph through all 6 combat forms—each faster, deadlier, and more airborne than the last.</p>
+        </div>
+
+        <div class="grid-6">
+          <article class="card">
+            <div class="unit-stage">
+              <img class="unit-img" src="TemplateData/renders/cyber-car.png" alt="Cyber Car 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-cyan">STAGE 01</span>
+            </div>
+            <h3>Cyber Car</h3>
+            <p>High-traction cyber coupe with responsive stomp jumps and rapid turbo drive.</p>
+          </article>
+
+          <article class="card">
+            <div class="unit-stage unit-stage-amber">
+              <img class="unit-img" src="TemplateData/renders/super-car.png?v=20261206-supercar-v6" alt="Super Car 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-amber">STAGE 02 · ARMED</span>
+            </div>
+            <h3>Super Car</h3>
+            <p>Deploys the roof-mounted plasma cannon and unlocks ranged combat with 30 max ammo.</p>
+          </article>
+
+          <article class="card card-crimson">
+            <div class="unit-stage unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/gun-car.png?v=20261206-supercar-v6" alt="Gun Car Overdrive 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-crimson">STAGE 03 · OVERDRIVE CAR</span>
+            </div>
+            <h3>Gun Car</h3>
+            <p>Widebody apex hypercar interceptor tuned for higher top speed and aggressive lane clearing.</p>
+          </article>
+
+          <article class="card">
+            <div class="unit-stage unit-stage-violet">
+              <img class="unit-img" src="TemplateData/renders/transformer-mech.png" alt="Transformer Mech 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-violet">STAGE 04 · BIPEDAL</span>
+            </div>
+            <h3>Transformer Mech</h3>
+            <p>Full bipedal mech conversion with heavy jet lift, melee dash momentum, and boosted plasma velocity.</p>
+          </article>
+
+          <article class="card card-titan">
+            <div class="unit-stage">
+              <img class="unit-img" src="TemplateData/renders/apex-titan-mech.png" alt="Apex Titan Mech 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-titan">STAGE 05 · TITAN</span>
+              <span class="perk-pill">DOUBLE JET</span>
+            </div>
+            <h3>Apex Titan</h3>
+            <p>Winged V-frame juggernaut armed with a mid-air double jet jump, faster 0.17s cyclic fire, and 40 base ammo.</p>
+            <div class="titan-specs">
+              <span>+1 Air Jet</span>
+              <span>40 Base Ammo</span>
+              <span>0.17s Fire</span>
+            </div>
+          </article>
+
+          <article class="card card-boss">
+            <div class="unit-stage unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/omega-overlord-mech.png" alt="Overlord Mech 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-crimson">STAGE 06 · SUPREME</span>
+              <span class="perk-pill">TRIPLE JET · 50 AMMO</span>
+            </div>
+            <h3>Overlord Mech</h3>
+            <p>Omega reactor vanguard with dual forearm cannons, 0.14s rapid fire, 50 base ammo, and 2 extra air jumps.</p>
+            <div class="titan-specs">
+              <span>+2 Air Jets</span>
+              <span>50 Base Ammo</span>
+              <span>0.14s Rapid</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="special-modes" class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">COMMAND BRIEFING // BOSSES, FUSION &amp; POWER-UPS</span>
+            <h2 class="section-title">6 Sector Bosses &amp; Co-Op Combiner</h2>
+          </div>
+          <p class="section-desc">Every 500m locks into a unique boss arena before unsealing the Sector Extraction Vault—and in Loop 2+ (starting with Junk Colossus at 3000m) &amp; Boss Rush, all 6 Guardians return in overclocked remixes.</p>
+        </div>
+
+        <div class="grid-6">
+          <article class="card card-boss">
+            <div class="unit-stage unit-stage-lg unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/laser-mecha-boss.png" alt="Apex Laser-Mech Boss 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-crimson">SECTOR 1 · 500m</span>
+              <span class="perk-pill">MK.2 AT 3000m</span>
+            </div>
+            <h3>Apex Laser-Mech</h3>
+            <p>Locks the Neon Outskirts arena with sweeping magma beams, seismic leaps, and kneeling weak-point phases.</p>
+          </article>
+
+          <article class="card">
+            <div class="unit-stage unit-stage-lg unit-stage-amber">
+              <img class="unit-img" src="TemplateData/renders/sky-lancer-boss.png" alt="Sky Lancer Boss 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-amber">SECTOR 2 · 1000m</span>
+              <span class="perk-pill">AERIAL ASSAULT</span>
+            </div>
+            <h3>Aegis V-12 Sky Lancer</h3>
+            <p>Twin-rotor gunship reigning over Shield Foundry with tracer sweeps, missile barrages, and spin-dash dive runs.</p>
+          </article>
+
+          <article class="card card-boss">
+            <div class="unit-stage unit-stage-lg unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/crimson-wyrm-boss.png" alt="Crimson Wyrm Boss 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-crimson">SECTOR 3 · 1500m</span>
+              <span class="perk-pill">HEAD CRIT ZONE</span>
+            </div>
+            <h3>Aegis R-03 Crimson Wyrm</h3>
+            <p>Articulated serpent dragon burrowing beneath Plasma Reactor for surprise smashes, tail waves, and plasma roars.</p>
+          </article>
+
+          <article class="card">
+            <div class="unit-stage unit-stage-lg unit-stage-violet">
+              <img class="unit-img" src="TemplateData/renders/void-harvester-boss.png" alt="Void Harvester Boss 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-violet">SECTOR 4 · 2000m</span>
+              <span class="perk-pill">WARP STRIDER</span>
+            </div>
+            <h3>Aegis X-04 Void Harvester</h3>
+            <p>Orbital spider-strider unleashing phase displacement teleports, orbital cannon fire, and scorpion harvester arcs.</p>
+          </article>
+
+          <article class="card card-boss">
+            <div class="unit-stage unit-stage-lg unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/mega-warden-boss.png" alt="Mega-Warden Boss 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-crimson">SECTOR 5 · 2500m</span>
+              <span class="perk-pill">MK.1+ SCALING</span>
+            </div>
+            <h3>Mega-Warden MK.1+</h3>
+            <p>Heavy Citadel quadruped guarding Extraction Vaults at 2500m and every Overdrive Loop finale with relentless twin salvos.</p>
+          </article>
+
+          <article class="card card-titan">
+            <div class="unit-stage unit-stage-lg unit-stage-emerald">
+              <img class="unit-img" src="TemplateData/renders/giga-fusion-mech.png" alt="Giga Fusion Co-Op Mech 3D Render" loading="lazy">
+            </div>
+            <div class="card-head">
+              <span class="stage-tag tag-emerald">2P CO-OP COMBINER</span>
+              <span class="perk-pill">PRESS [C] AT 100%</span>
+            </div>
+            <h3>Giga-Fusion Mech</h3>
+            <p>Team up in Local Same-Screen, Wi-Fi LAN (ENet), or WebSocket Relay Co-Op across Sector 1 Raid or Endless Chase, solve Dual Switches, and merge into a colossal titan.</p>
+          </article>
+        </div>
+
+        <div class="feature-strip" style="margin-top:16px;">
+          <article class="card card-boss" style="display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center;">
+            <div class="unit-stage unit-stage-amber" style="height:132px;margin:0;">
+              <img class="unit-img" src="TemplateData/renders/junk-colossus-boss.png" alt="Junk Colossus Boss 3D Render" loading="lazy">
+            </div>
+            <div>
+              <div class="card-head">
+                <span class="stage-tag tag-amber">LOOP 2 · 3000m</span>
+                <span class="perk-pill">BOSS RUSH FINALE</span>
+              </div>
+              <h3>Junk Colossus</h3>
+              <p>Salvaged industrial juggernaut wielding a rotary buzzsaw shield, arcing Scrap Mortars, low Magnet Beams, and double Seismic Crushes below 50% HP.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <span class="stage-tag tag-cyan">NEW OPERATIONS</span>
+              <span class="perk-pill">SECTOR SELECT · BOSS RUSH · DAILY</span>
+            </div>
+            <h3>Mission Command &amp; Mutators</h3>
+            <p>Drop directly into unlocked Sectors 1–5, conquer all 6 Guardians back-to-back in timed Boss Rush, compete on deterministic Daily Overdrive Seeds, or toggle 4 Run Mutators (Overcharge, Glass Cannon, Titan Gauntlet, Ironman).</p>
+          </article>
+        </div>
+
+        <div class="powerup-grid" aria-label="Tactical power-ups">
+          <div class="powerup-card">
+            <span class="stage-tag tag-amber">10s · HOLD READY</span>
+            <strong>OVERDRIVE</strong>
+            <p>Fires a 3-bolt plasma fan at half cooldown with infinite ammo—even as Stage 1 Cyber Car.</p>
+          </div>
+          <div class="powerup-card">
+            <span class="stage-tag tag-emerald">10s · MOBILITY</span>
+            <strong>HYPER SURGE</strong>
+            <p>Boosts drive speed by 1.35x, halves Dash cooldown, and adds +1 bonus air jet jump.</p>
+          </div>
+          <div class="powerup-card">
+            <span class="stage-tag tag-amber">8s · INVINCIBLE</span>
+            <strong>AEGIS MATRIX</strong>
+            <p>Full damage immunity plus an automatic gold contact sweep that shatters nearby units &amp; orbs.</p>
+          </div>
+          <div class="powerup-card">
+            <span class="stage-tag tag-violet">14s · PULL</span>
+            <strong>FLUX MAGNET</strong>
+            <p>Vacuums distant Energy Cells and Ammo packs straight to you (pauses pulling during boss intros).</p>
+          </div>
+          <div class="powerup-card">
+            <span class="stage-tag tag-cyan">15s · REWARDS</span>
+            <strong>2X OVERCLOCK</strong>
+            <p>Doubles Energy Cells and action scores; all active timers pause during boss intro cutscenes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="threats" class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">RECON DATABASE // ENDGAME ELITES &amp; GARRISON</span>
+            <h2 class="section-title">Hostile Machine Roster</h2>
+          </div>
+          <p class="section-desc">Standard bots scale in speed, HP, and fire cadence across sectors—before unleashing lethal Endgame Elites from Sector 4 onward.</p>
+        </div>
+
+        <div class="elite-callout">
+          <div class="elite-callout-head">
+            <div>
+              <span class="section-kicker" style="color:#fda4af;margin-bottom:2px;">SECTOR 4+ &amp; OVERDRIVE LOOPS // HIGH THREAT</span>
+              <h3 style="margin:0;font-size:18px;font-weight:850;">Endgame Elite Hunter Classes</h3>
+            </div>
+            <span class="perk-pill">SPAWN LATE &amp; SCALE EVERY 500m LOOP</span>
+          </div>
+
+          <div class="grid-3">
+            <article class="card card-boss">
+              <div class="unit-stage">
+                <img class="unit-img" src="TemplateData/renders/aegis-vanguard.png" alt="Aegis Vanguard 3D Render" loading="lazy">
+              </div>
+              <div class="card-head">
+                <span class="stage-tag tag-cyan">SHIELDED · NON-STOMPABLE</span>
+                <span class="perk-pill">5–10 HP</span>
+              </div>
+              <h3>Aegis Vanguard</h3>
+              <p>Blocks standard frontal shots with its Riot Shield. Flank behind during its 2–3 orb burst window or shatter its guard with Dash [<kbd>E</kbd>].</p>
+            </article>
+
+            <article class="card card-boss">
+              <div class="unit-stage unit-stage-violet">
+                <img class="unit-img" src="TemplateData/renders/phantom-stalker.png" alt="Phantom Stalker 3D Render" loading="lazy">
+              </div>
+              <div class="card-head">
+                <span class="stage-tag tag-violet">BLINK ASSASSIN</span>
+                <span class="perk-pill">3–6 HP</span>
+              </div>
+              <h3>Phantom Stalker</h3>
+              <p>Tracks your altitude with aimed orbs, paints a crimson lock beam, and slashes through your lane at blinding speed.</p>
+            </article>
+
+            <article class="card card-boss">
+              <div class="unit-stage unit-stage-amber">
+                <img class="unit-img" src="TemplateData/renders/plasma-sniper.png" alt="Plasma Sniper 3D Render" loading="lazy">
+              </div>
+              <div class="card-head">
+                <span class="stage-tag tag-amber">22m RAILGUNNER</span>
+                <span class="perk-pill">4–7 HP</span>
+              </div>
+              <h3>Plasma Sniper</h3>
+              <p>Locks onto targets across wide gaps, fires high-velocity 2-round bursts, and backstep-hops out of close-range rushes.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="threat-dossier-grid">
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage">
+              <img class="unit-img" src="TemplateData/renders/crawler-drone.png" alt="Crawler Drone 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-cyan">PATROL · SCALING SPD</span></div>
+            <h3>Crawler Drone</h3>
+            <p>Fast deck scout; speeds up sharply in late sectors. Stomp or shoot for steady ammo drops.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage">
+              <img class="unit-img" src="TemplateData/renders/shield-bot.png" alt="Shield Bot 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-cyan">KICKABLE SHELL</span></div>
+            <h3>Shield Bot</h3>
+            <p>Rushes lanes at rising speeds; stomp cleanly to kick its spinning shell through trailing enemies.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/mine-bot.png" alt="Mine Bot 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-crimson">SPIKED · 1–2 HP</span></div>
+            <h3>Mine Bot</h3>
+            <p>Spiked perimeter walker; immune to unsafe stomps and gains extra armor in Overdrive Loops.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage unit-stage-violet">
+              <img class="unit-img" src="TemplateData/renders/hunter-drone.png" alt="Hunter Drone 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-violet">AERIAL · 1–2 HP</span></div>
+            <h3>Hunter Drone</h3>
+            <p>Oscillating skyway interceptor policing high catwalks, Boost Rings, and mid-air jet routes.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/laser-turret.png" alt="Laser Turret 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-crimson">EMPLACEMENT · 1–2 HP</span></div>
+            <h3>Laser Turret</h3>
+            <p>Automated cannon turret whose fire rate tightens (2.4s down to 1.25s) and orb speed climbs with distance.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage unit-stage-violet">
+              <img class="unit-img" src="TemplateData/renders/bomber-drone.png" alt="Bomber Drone 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-violet">ORBITAL BOMBER · 1–2 HP</span></div>
+            <h3>Bomber Drone</h3>
+            <p>Twin-rotor carrier dropping Shock Mines above chasms at faster intervals in late tiers.</p>
+          </article>
+
+          <article class="card threat-card">
+            <div class="unit-stage threat-stage unit-stage-amber">
+              <img class="unit-img" src="TemplateData/renders/heavy-mech.png" alt="Heavy Mech 3D Render" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-amber">JUGGERNAUT · 2–5 HP</span></div>
+            <h3>Heavy Mech</h3>
+            <p>Armored walker whose hull armor and stride pace scale up across sectors—cracking into Aegis Vanguards near endgame.</p>
+          </article>
+
+          <article class="card threat-card card-boss">
+            <div class="unit-stage threat-stage unit-stage-crimson">
+              <img class="unit-img" src="TemplateData/renders/mega-warden-boss.png" alt="Overdrive Boss Loops" loading="lazy">
+            </div>
+            <div class="card-head"><span class="stage-tag tag-crimson">LOOP 2+ REMIXES</span></div>
+            <h3>Overdrive Wardens</h3>
+            <p>Past 2500m, Threat Tiers climb infinitely (T06+) with weighted hazard gauntlets and accelerated MK.II+ Bosses.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sectors" class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">WORLD PROGRESSION // 500m TIERS &amp; OVERDRIVE LOOPS</span>
+            <h2 class="section-title">Biomes, Hangar Store &amp; Training Bay</h2>
+          </div>
+          <p class="section-desc">Advance every 500m through 5 atmospheric sci-fi sectors—then break into infinite Loop 2+ Overdrive Tiers past 2500m.</p>
+        </div>
+
+        <div class="list-stack">
+          <div class="row-item">
+            <div><strong>Sector 1 — Neon Outskirts (Apex Laser-Mech at 500m)</strong><span>Overgrown ruins, chasms, Jump Pads, Crawler patrols, and opening Reactor Pods.</span></div>
+            <span class="badge-dist">0m – 499m</span>
+          </div>
+          <div class="row-item">
+            <div><strong>Sector 2 — Shield Foundry (Sky Lancer at 1000m)</strong><span>Industrial hover-bridges, Shield Bots, Bomber Drones, and foundry hazards.</span></div>
+            <span class="badge-dist">500m – 999m</span>
+          </div>
+          <div class="row-item">
+            <div><strong>Sector 3 — Plasma Reactor (Crimson Wyrm at 1500m)</strong><span>Tighter Laser Gates, Spiny Mine Bots, Plasma Turrets, and hillside terraces.</span></div>
+            <span class="badge-dist">1000m – 1499m</span>
+          </div>
+          <div class="row-item">
+            <div><strong>Sector 4 — Orbital Gauntlet (Void Harvester at 2000m)</strong><span>Fragile Holo-Bridges, Aero-Ring sky canyons, and early Aegis Vanguard / Phantom Stalker threats.</span></div>
+            <span class="badge-dist">1500m – 1999m</span>
+          </div>
+          <div class="row-item">
+            <div><strong>Sector 5 — Titan Citadel (Mega-Warden at 2500m)</strong><span>Volatile munitions, Plasma Snipers, high-tier Heavy Mechs, and endgame Citadel defenses.</span></div>
+            <span class="badge-dist">2000m – 2499m</span>
+          </div>
+          <div class="row-item row-item-titan">
+            <div><strong>Overdrive Loops — Threat Lv 06+ (MK.II+ Boss Remixes)</strong><span>Biomes cycle with weighted hard chunks, denser Elites, faster hazards, +15% score &amp; up to +150% Vault Cell bonuses!</span></div>
+            <span class="badge-dist badge-titan">2500m+ INFINITE</span>
+          </div>
+        </div>
+
+        <div class="feature-strip">
+          <div class="card">
+            <div class="card-head">
+              <span class="stage-tag tag-amber">CUSTOMIZATION &amp; ARSENAL</span>
+              <span class="perk-pill">25 SKINS · 4 WEAPONS · CODEX</span>
+            </div>
+            <h3>Skin Store, Weapon Modules &amp; Milestones</h3>
+            <p>Spend Vault Energy Cells on Hangar upgrades, unlock <strong>4 Weapon Modules</strong> (<em>Plasma Pulse</em>, <em>Tri-Scatter</em>, <em>Rail Lance</em>, <em>Seeker Pod</em>), customize across <strong>25 Vehicle Skins</strong> &amp; <strong>6 Glow Accents</strong>, inspect all 16 units in the <strong>3D Codex</strong>, and claim <strong>12 Milestone Achievements</strong>.</p>
+          </div>
+          <div class="card">
+            <div class="card-head">
+              <span class="stage-tag tag-cyan">NEW // 8-STAGE DIAGNOSTICS</span>
+              <span class="perk-pill">SKIPPABLE CUTSCENES</span>
+            </div>
+            <h3>Interactive Training Bay Protocol</h3>
+            <p>Launch straight into the Initiation Bay cutscene, test Drive/Dash, Jump/Break, Plasma Aim, Reactor Evolution, Laser Timing, Vault Banking, Order-Tracked Survival Pads, and the Emergency Revive simulator with adaptive Desktop or Android Touch prompts.</p>
+          </div>
+        </div>
+
+        <div class="apk-banner">
+          <div>
+            <h3>Optimized for Android Mobile (Forward Mobile 720p Engine)</h3>
+            <p>Tuned with a 720p smart 3D resolution cap, 16-tap outline shader, throttled HUD redraws, 60 FPS thermal pacing, customizable Floating Thumbstick &amp; Touch Layout Editor, and ENet Wi-Fi LAN Co-Op.</p>
+          </div>
+          <a class="btn-apk" href="/CyberMechRunner.apk" download="CyberMechRunner.apk">Download Android APK (54 MB)</a>
+        </div>
+      </section>
+
+      <section id="controls" class="section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">PILOT INTERFACE // INPUT MAP</span>
+            <h2 class="section-title">Controls &amp; Mobile Touch</h2>
+          </div>
+          <p class="section-desc">Seamless support for Keyboard + Mouse Aim, Gamepads, 2P Same-Screen Local Co-Op, and customizable Multi-Touch.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head"><span class="stage-tag tag-cyan">DESKTOP, MOUSE &amp; GAMEPAD</span></div>
+            <table class="ctrl-table">
+              <tr><td>Drive / Strafe</td><td>A / D, Arrow Keys, or Left Stick</td></tr>
+              <tr><td>Jump &amp; Air Jets</td><td>Space / W / Up / Gamepad A</td></tr>
+              <tr><td>Cycle Weapon Module</td><td>Q / Gamepad X (Rebindable)</td></tr>
+              <tr><td>360° Aim &amp; Plasma Fire</td><td>Mouse Cursor Aim + F / K / Enter / Left-Click</td></tr>
+              <tr><td>Combat Dash (Shatters Shields)</td><td>E / Ctrl / Right-Click / LB / RB / Y</td></tr>
+              <tr><td>Giga-Fusion &amp; Pause</td><td>Press [C] (Co-Op 100%) · Esc or P (Pause)</td></tr>
+            </table>
+          </div>
+          <div class="card">
+            <div class="card-head"><span class="stage-tag tag-emerald">ANDROID TOUCH, REMAPS &amp; CO-OP</span></div>
+            <table class="ctrl-table">
+              <tr><td>Smart Mobile Auto-Enable</td><td>Detects touchscreens &amp; phones automatically</td></tr>
+              <tr><td>Drive Pad Modes</td><td>Fixed, Follow Thumbstick, or Classic D-Pad</td></tr>
+              <tr><td>Keyboard &amp; Pad Remaps</td><td>Settings &rarr; Keyboard &amp; Gamepad Keybinds</td></tr>
+              <tr><td>Touch Layout Customizer</td><td>Settings &rarr; Customize Touch Layout (drag &amp; scale)</td></tr>
+              <tr><td>LAN &amp; WebSocket Co-Op</td><td>ENet Port 7777 LAN or WS:// Relay URL</td></tr>
+              <tr><td>Local 2P Same-Screen</td><td>P1 (WASD/F/E) + P2 (Arrows/Enter/Period)</td></tr>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>CYBER MECH RUNNER · Godot 4 Web &amp; Android Edition</span>
+        <span>6-Stage Evolution · 5 Sector Bosses · Overdrive Loops · 10 Enemy Classes</span>
+      </div>
+    </footer>
+
+    <script>
+      const canvas = document.querySelector("#unity-canvas");
+      const fullscreenContainer = document.querySelector("#unity-fullscreen-container");
+      const loadingContainer = document.querySelector("#unity-loading-container");
+      const progressBarFull = document.querySelector("#unity-progress-bar-full");
+      const loaderPercent = document.querySelector("#loader-percent");
+      const loaderStatus = document.querySelector("#loader-status");
+      const loaderStage = document.querySelector("#loader-stage");
+      const exitTheaterBtn = document.querySelector("#exit-theater-btn");
+
+      const isMobileDevice = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+      window.addEventListener("keydown", function(e) {
+        if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].indexOf(e.code) !== -1) {
+          const activeTag = document.activeElement ? document.activeElement.tagName : "";
+          if (activeTag !== "INPUT" && activeTag !== "TEXTAREA") {
+            e.preventDefault();
+          }
+        }
+      }, { passive: false });
+
+      function showEngineBanner(msg, type) {
+        const warningBanner = document.querySelector("#unity-warning");
+        function updateBannerVisibility() {
+          warningBanner.style.display = warningBanner.children.length ? "block" : "none";
+        }
+        const div = document.createElement("div");
+        div.textContent = msg;
+        div.style.padding = "10px 14px";
+        div.style.fontWeight = "600";
+        if (type === "error") {
+          div.style.background = "#dc2626";
+          div.style.color = "#ffffff";
+        } else {
+          div.style.background = "#f59e0b";
+          div.style.color = "#050814";
+          setTimeout(function() {
+            if (div.parentNode === warningBanner) warningBanner.removeChild(div);
+            updateBannerVisibility();
+          }, 5000);
+        }
+        warningBanner.appendChild(div);
+        updateBannerVisibility();
+      }
+
+      function updateLoadingUI(progress) {
+        const pct = Math.min(100, Math.max(2, Math.round(progress * 100)));
+        progressBarFull.style.width = pct + "%";
+        loaderPercent.textContent = pct + "%";
+        if (progress < 0.35) {
+          loaderStatus.textContent = "BOOTING NEURAL CORE...";
+          loaderStage.textContent = "LOADING ENGINE";
+        } else if (progress < 0.75) {
+          loaderStatus.textContent = "SYNCHRONIZING 3D SKYLINE...";
+          loaderStage.textContent = "UNPACKING WORLD";
+        } else if (progress < 1) {
+          loaderStatus.textContent = "ARMING PLASMA SYSTEMS...";
+          loaderStage.textContent = "ALMOST READY";
+        } else {
+          loaderStatus.textContent = "SYSTEMS ONLINE";
+          loaderStage.textContent = "DEPLOYED";
+        }
+      }
+
+      function enterFullscreen() {
+        if (typeof fullscreenContainer.requestFullscreen === "function" && !isMobileDevice) {
+          fullscreenContainer.requestFullscreen().catch(() => {
+            fullscreenContainer.classList.toggle("is-theater-expanded");
+          });
+          return;
+        }
+        fullscreenContainer.classList.toggle("is-theater-expanded");
+      }
+
+      document.querySelector("#unity-fullscreen-button").onclick = enterFullscreen;
+      document.querySelector("#nav-fullscreen-btn").onclick = function() {
+        document.querySelector("#play").scrollIntoView({ behavior: "smooth" });
+        enterFullscreen();
+      };
+      exitTheaterBtn.onclick = function() {
+        fullscreenContainer.classList.remove("is-theater-expanded");
+        if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen().catch(() => {});
+        }
+      };
+
+      const copyLinkBtn = document.querySelector("#copy-link-btn");
+      copyLinkBtn.onclick = function() {
+        const url = window.location.origin + window.location.pathname;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(() => {
+            copyLinkBtn.textContent = "Copied!";
+            setTimeout(() => { copyLinkBtn.textContent = "Copy Link"; }, 1800);
+          });
+        }
+      };
+
+      function bootGodot() {
+        const script = document.createElement("script");
+        script.src = "/Build/index.js?v=20261216-v5";
+        script.onload = () => {
+          const engine = new Engine({
+            args: [],
+            canvasResizePolicy: 2,
+            ensureCrossOriginIsolationHeaders: false,
+            executable: "/Build/index",
+            experimentalVK: false,
+            fileSizes: {
+              "/Build/index.pck": 29877568,
+              "/Build/index.wasm": 32012415
+            },
+            focusCanvas: true,
+            gdextensionLibs: [],
+            mainPack: "/Build/index.pck",
+            canvas: canvas
+          });
+          engine.startGame({
+            onProgress: function(current, total) {
+              if (total > 0) {
+                updateLoadingUI(current / total);
+              }
+            }
+          }).then(() => {
+            loadingContainer.classList.add("is-hidden");
+            canvas.focus();
+          }).catch((message) => {
+            loaderStatus.textContent = "STARTUP FAILED";
+            showEngineBanner(String(message), "error");
+          });
+        };
+        document.body.appendChild(script);
+      }
+
+      bootGodot();
+    </script>
+
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function() {
+          navigator.serviceWorker.getRegistrations()
+            .then(function(regs) {
+              regs.forEach(function(reg) { reg.unregister(); });
+            })
+            .catch(function() {});
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cyetfvmh46trg"]
+
+[ext_resource type="Script" uid="uid://bnr24c1ohmqmf" path="res://tests/powerup_verify.gd" id="1"]
+
+[node name="PowerupVerify" type="Node" unique_id=1043932119]
+script = ExtResource("1")

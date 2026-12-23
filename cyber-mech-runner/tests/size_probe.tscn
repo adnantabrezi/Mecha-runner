@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ccnwrjbj04tvt"]
+
+[ext_resource type="Script" uid="uid://chqrslr3d7u8r" path="res://tests/size_probe.gd" id="1"]
+
+[node name="SizeProbe" type="Node" unique_id=698126048]
+script = ExtResource("1")

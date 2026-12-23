@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://6ej0sgfkf4fg"]
+
+[ext_resource type="Script" uid="uid://dalf3t8hra87h" path="res://tests/terrain_gap_live.gd" id="1"]
+
+[node name="TerrainGapLive" type="Node" unique_id=1285363949]
+script = ExtResource("1")

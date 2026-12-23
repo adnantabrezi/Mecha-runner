@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bfkgxenbq4xen"]
+
+[ext_resource type="Script" uid="uid://dtrcowbm51o85" path="res://tests/perf_probe.gd" id="1"]
+
+[node name="PerfProbe" type="Node" unique_id=243970541]
+script = ExtResource("1")

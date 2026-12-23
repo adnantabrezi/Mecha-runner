@@ -1,0 +1,57 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Cyber-mech-runner"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+CoopSessionConfig="*res://scripts/autoload/coop_session_config.gd"
+PlasmaTargetRegistry="*res://scripts/core/plasma_target_registry.gd"
+RetroAudio="*res://scripts/autoload/retro_audio.gd"
+UpgradeState="*res://scripts/autoload/upgrade_state.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[layer_names]
+
+3d_physics/layer_1="World"
+3d_physics/layer_2="Player"
+3d_physics/layer_3="Enemy"
+3d_physics/layer_4="PlayerProjectile"
+3d_physics/layer_5="EnemyProjectile"
+3d_physics/layer_6="Pickup"
+3d_physics/layer_7="Trigger"
+3d_physics/layer_8="Destructible"
+
+[physics]
+
+common/physics_ticks_per_second=50
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=9.81
+common/physics_interpolation=true
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size.mobile=1024
+anti_aliasing/quality/msaa_3d=1
+lights_and_shadows/positional_shadow/atlas_size.mobile=1024
+anti_aliasing/quality/msaa_3d.mobile=0

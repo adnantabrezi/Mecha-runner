@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bgelmhks5ufb5"]
+
+[ext_resource type="Script" path="res://tests/store_and_visuals_verify.gd" id="1"]
+
+[node name="StoreAndVisualsVerify" type="Node"]
+process_mode = 3
+script = ExtResource("1")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d70axai4uw3q"]
+
+[ext_resource type="Script" uid="uid://lhpflhgvlgyx" path="res://tests/void_fix_probe.gd" id="1"]
+
+[node name="VoidFixProbe" type="Node" unique_id=1604181317]
+script = ExtResource("1")

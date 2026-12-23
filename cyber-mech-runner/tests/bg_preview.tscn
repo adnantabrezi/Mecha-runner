@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c0dbl5sr73lwh"]
+
+[ext_resource type="Script" uid="uid://j6h4e1ewkoo0" path="res://tests/bg_preview.gd" id="1"]
+
+[node name="BgPreview" type="Node" unique_id=1709830707]
+script = ExtResource("1")

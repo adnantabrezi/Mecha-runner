@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b64xj22bof0j7"]
+
+[ext_resource type="Script" uid="uid://dwel3lb2fdp8v" path="res://tests/shield_outline_probe.gd" id="1"]
+
+[node name="ShieldOutlineProbe" type="Node" unique_id=441551277]
+script = ExtResource("1")

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/pause_verify.gd" id="1"]
+
+[node name="PauseVerify" type="Node"]
+process_mode = 3
+script = ExtResource("1")

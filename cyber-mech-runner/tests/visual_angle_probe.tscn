@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b22finhsbgy01"]
+
+[ext_resource type="Script" path="res://tests/visual_angle_probe.gd" id="1"]
+
+[node name="VisualAngleProbe" type="Node"]
+process_mode = 3
+script = ExtResource("1")

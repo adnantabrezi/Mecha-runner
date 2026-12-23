@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dkuki67r0r6yq"]
+
+[ext_resource type="Script" uid="uid://duai37rixxana" path="res://tests/void_probe.gd" id="1"]
+
+[node name="VoidProbe" type="Node" unique_id=1044179810]
+script = ExtResource("1")

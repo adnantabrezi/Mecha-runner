@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tests/boss_arena_verify.gd" id="1"]
+
+[node name="BossArenaVerify" type="Node"]
+script = ExtResource("1")

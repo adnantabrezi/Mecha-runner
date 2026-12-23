@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ddp80kdck65dg"]
+
+[ext_resource type="Script" uid="uid://b8ulqrlld658t" path="res://tests/pit_probe.gd" id="1"]
+
+[node name="PitProbe" type="Node" unique_id=1434855936]
+script = ExtResource("1")

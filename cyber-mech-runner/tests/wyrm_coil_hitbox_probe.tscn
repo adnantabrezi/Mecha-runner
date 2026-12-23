@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://biwr2pfewvfu2"]
+
+[ext_resource type="Script" uid="uid://dbjplsj6omyof" path="res://tests/wyrm_coil_hitbox_probe.gd" id="1"]
+
+[node name="WyrmCoilHitboxProbe" type="Node" unique_id=1772531711]
+script = ExtResource("1")

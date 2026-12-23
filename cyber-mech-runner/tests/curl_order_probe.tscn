@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://6rrrbp1df6gp"]
+
+[ext_resource type="Script" uid="uid://bctx751wv4h07" path="res://tests/curl_order_probe.gd" id="1"]
+
+[node name="CurlOrderProbe" type="Node3D" unique_id=1425891596]
+script = ExtResource("1")

@@ -1,0 +1,24 @@
+# robots.txt for Cyber Mech Runner
+# https://mech-runner.adnantabrezi.me
+
+User-agent: *
+Allow: /
+# Skip the large Unity WebGL build assets and internal API routes.
+Disallow: /Build/
+Disallow: /api/
+Disallow: /_template.html
+
+# Explicitly welcome major crawlers.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://mech-runner.adnantabrezi.me/sitemap.xml

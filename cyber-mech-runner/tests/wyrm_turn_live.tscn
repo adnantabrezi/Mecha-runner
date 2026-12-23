@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bo6r8hrjjbsh7"]
+
+[ext_resource type="Script" uid="uid://dngvf8faym1vu" path="res://tests/wyrm_turn_live.gd" id="1"]
+
+[node name="WyrmTurnLive" type="Node" unique_id=1328157692]
+script = ExtResource("1")

@@ -1,0 +1,18 @@
+{
+  "mcp": {
+    "servers": {
+      "godot": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@codyklim/godot-mcp",
+          "--project",
+          "/home/adnan/Desktop/Cyber-mech-runner-godot/cyber-mech-runner",
+          "--godot-path",
+          "/usr/bin/godot"
+        ]
+      }
+    }
+  }
+}
